@@ -6,15 +6,15 @@
 
 # Installing
 ## CocoaPod
-SwiftFFDB can be installed using CocoaPod
-```
-vim Podfile
-```
-Then,edit the Podfile,add SwiftFFDB:
+To integrate SwiftFFDB into your Xcode project using CocoaPods, specify it in your `Podfile`:
 ```
 platform :ios, '8.0'
 target 'YouApp' do
 use_frameworks!
 pod 'SwiftFFDB'
 end
+```
+Then, run the following command:
+```
+$ pod install
 ```
