@@ -37,7 +37,7 @@ class Person: FFObject {
 | integer | Int,Int8,Int16,Int32,Int64 |
 | Bool | Bool |
 | text | Default |
-| Blob | Data,[String:Any] |  
+| Blob | Data |  
 
 ## Custom Column
 `static func memoryPropertys() -> [String]?` can help you overlook column,If you don't want to save `memoryColumn` in SQLite:
